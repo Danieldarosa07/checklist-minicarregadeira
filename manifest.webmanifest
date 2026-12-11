@@ -1,0 +1,16 @@
+{
+  "name": "Checklist de Minicarregadeiras",
+  "short_name": "Checklist Mini",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f0f3f6",
+  "theme_color": "#142536",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
